@@ -16,3 +16,12 @@ if(fs.existsSync(dirLogs)) {
 }else{
     console.log('logs dir isnt exist')
 }
+
+// i also did this one with forEach ( i prefer that)
+
+// if(fs.existsSync(dirLogs)) {
+//     const files = fs.readdirSync(dirLogs)
+//     files.forEach(file => {
+//         fs.unlinkSync(path.join(dirLogs, file))
+//     })
+// }
